@@ -1,0 +1,1 @@
+print("Starting my elite journey - Day 1")
